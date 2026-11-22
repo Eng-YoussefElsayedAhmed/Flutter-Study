@@ -56,7 +56,7 @@ class _RegisterPageState extends State<RegisterPage> {
       ).showSnackBar(SnackBar(content: Text(message)));
       Navigator.of(
         context,
-      ).push(MaterialPageRoute(builder: (context) => DashboardPage()));
+      ).push(MaterialPageRoute(builder: (context) => DashboardPage(username: _emailcontroller.text,)));
     }
   }
 

@@ -28,7 +28,7 @@ class _LoginState extends State<Login> {
       ).showSnackBar(SnackBar(content: Text(message)));
       Navigator.of(
         context,
-      ).push(MaterialPageRoute(builder: (context) => DashboardPage()));
+      ).push(MaterialPageRoute(builder: (context) => DashboardPage(username: _emailcontroller.text,)));
       status = true;
     }
     if (status = false) {
