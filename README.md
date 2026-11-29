@@ -8,3 +8,4 @@ Username used: Youssef
 Password: 123456789
 
 # Task 2: Auth Flow (Login & Register) with a Dashboard List
+Simple (static) login and register pages with a landing page before them to decide which page to go to whether it is login or register and a dashboard for displaying dummy (static products).
