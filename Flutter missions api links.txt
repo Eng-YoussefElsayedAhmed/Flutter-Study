@@ -1,0 +1,27 @@
+https://192.168.21.240:5001/api/products
+https://192.168.21.240:5001/api/weather
+https://192.168.21.240:5001/api/books
+
+
+
+
+
+
+
+
+
+Auth
+http://192.168.20.65:5127/api/User/Registration
+{
+  "username": "BelalAhmed",
+  "email": "belal@gmail.com",
+  "department": "SD",
+  "title": "Full Stack",
+  "password": "Belal@123",
+  "age": 26
+}
+http://192.168.20.65:5127/api/User/Login
+{
+  "userName": "MohamedHassan",
+  "password": "M@dmin123"
+}
